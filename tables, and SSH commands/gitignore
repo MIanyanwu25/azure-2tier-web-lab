@@ -1,0 +1,13 @@
+# SSH keys — NEVER commit these
+*.pem
+*.ppk
+id_rsa
+id_rsa.pub
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
