@@ -15,9 +15,11 @@ This lab creates a working environment where you can learn and test network conn
 ---
 
 ## 🏗️ Architecture
+<img width="5481" height="7101" alt="diagram" src="https://github.com/user-attachments/assets/4f07bdbf-90a9-4145-a147-4238aa3caf19" />
 
 ```
-                        ┌──────────────────────────────────┐
+
+                       ┌──────────────────────────────────┐
   Internet              │         vnet-lab02 (10.0.0.0/16) │
      │                  │                                  │
      ▼                  │  ┌──────────────────────────┐    │
