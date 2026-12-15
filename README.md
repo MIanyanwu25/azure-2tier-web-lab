@@ -1,6 +1,5 @@
 # Lab 02: Building a Secure 2-Tier Web Application
 
-**Author:** Jhante Charles
 **Estimated Time:** 60 Minutes
 **Difficulty:** 🟢 Beginner
 
